@@ -13,11 +13,7 @@ airflow.cfg
 unittests.cfg
 *.airflowignore
 
-# Datasets
-data/raw/
-data/processed/
-*.csv
-*.json
+
 
 # Jupyter and notebooks
 .ipynb_checkpoints/
