@@ -57,7 +57,6 @@ Containerization	Docker Compose
 Project Structure
 
 airflow/
-│
 ├── dags/
 │   └── ecommerce_pipeline/
 │       ├── ecommerce_dag.py
@@ -74,6 +73,7 @@ airflow/
 ├── data/
 │   ├── raw/
 │   └── processed/
+│
 ├── docker-compose.yml
 └── README.md
 
